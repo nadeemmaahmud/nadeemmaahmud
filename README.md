@@ -20,7 +20,7 @@ I am a backend-focused engineer specializing in Python and the Django ecosystem.
 
 ### 💼 Professional Experience
 
-**Software Engineer** | *Confidential Tech Startup* | *Oct 2025 – Present*
+**Software Engineer** | *Confidential Tech Startup* | *Nov 2024 – Present*
 * Designed, developed, and maintained scalable RESTful backend services using Python and Django REST Framework for AI-powered business applications.
 * Integrated third-party APIs and internal AI microservices; implemented JWT-based authentication and role-based access control (RBAC).
 * Optimized system performance, scalability, and reliability through Redis-based API caching, reducing average API response latency and improving overall throughput.
